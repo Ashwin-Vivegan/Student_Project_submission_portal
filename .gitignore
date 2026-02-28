@@ -1,0 +1,19 @@
+# Root
+node_modules/
+.env
+*.log
+
+# Uploads (local dev only)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+
+# Backend
+backend/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
