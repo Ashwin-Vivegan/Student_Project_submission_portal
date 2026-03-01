@@ -17,3 +17,7 @@ backend/node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Nested/unrelated directories
+Student_Project_submission_portal/
+telegram/
